@@ -1,0 +1,102 @@
+body{
+    background-color: rgb(236, 241, 246);
+    color: rgb(0, 0, 0);
+    font-style: oblique;
+    font-weight: 20px;
+    padding:10px;
+}
+.container1{
+    background-color: #e3ebf0;
+    color: black;
+}
+.text button{
+    background-color: rgb(151, 102, 102);
+    font-style: italic;
+    border-radius: 10px;
+    border-color: black;
+}
+.product{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    margin: 0px;
+}
+
+.flower{
+    background-color: #c56c6c;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flow{
+  background-color: #bfb7b7;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.floo{
+  background-color: #c3a6a6;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flooo{
+  background-color: #857f7f;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flo{
+  background-color: #513a3a;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flowe{
+  background-color: #cda6a6d3;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flowers{
+  background-color: #ce4848d3;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flowerss{
+  background-color: #433e3ed3;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flowersss{
+  background-color: #bd94bbd3;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+
+.flowerssss{
+  background-color: #b5afcfd3;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flowersssss{
+  background-color: #a97f7fd3;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.flowerssssss{
+  background-color: #682727d3;
+    padding: 10px;
+    margin: 30px;
+    border-radius: 10px;
+}
+.container2{
+    background-color: #e3ebf0;
+    color: black;
+    font-style: oblique;
+}
